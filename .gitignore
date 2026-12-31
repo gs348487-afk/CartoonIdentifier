@@ -1,0 +1,6 @@
+.env
+GEMINI_API_KEY*.txt
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
